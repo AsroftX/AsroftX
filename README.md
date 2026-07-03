@@ -4,6 +4,9 @@
 
 I enjoy building interactive experiences through game development while exploring the ever-growing world of digital media and creative technology.
 
+![Visual Studio](https://img.shields.io/badge/Game_Design-5C2D41?logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/Gameplay_Programming-007ABC?logo=visualstudiocode&logoColor=white)
+
 ---
 
 ## 🎮 About Me
